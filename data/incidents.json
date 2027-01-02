@@ -133,7 +133,7 @@
       "data_types": "未確認（公式発表を確認中）",
       "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2lxNW1mZ25kM2x0U1ZEYjFFalh3WEJCYlZsX25LWG9JRzhJTk5ET0dmMF8yYk9qYTdYc3FCR25UTDlQbGZyWllvUzd2b1hZOW51b1BDSHk4QUFGRWZxVWhDQnNLSW5IVEZIRXFNbDJNaWs2a1hYMnNPRDAwRHFzNEVkSnkyTWREREZuTjU3bG90N28tVWQ0a1RhWWt6TjBPS1VpUWc5M0pvdnpTZVdzbC1jdEJlOFpwMmtBb0FHYzgxUmt1VGVydGNQWS0?oc=5",
       "followup_url": "",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "source_type": "news_rss_candidate"
     },
     {
@@ -347,6 +347,21 @@
       "source_type": "news_rss_candidate"
     },
     {
+      "id": "hccdricuvfvkwtcfpimjkwsk5it3lss2q3qtriwen0rknosvpfdhpeswtyyl9vlvzknfmxcdnrtjq0dggzttg-oc-5",
+      "organization": "記事本文で確認してください",
+      "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks - The New York Times",
+      "summary": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks    The New York Times",
+      "country": "海外",
+      "status": "investigating",
+      "published": "2026-12-31",
+      "records": "未確認",
+      "data_types": "未確認（公式発表を確認中）",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wRW92MjVpQUc1d1dRTFNJWDBnS05LTnBGYUoyeW1MRmFaZmlJdHhvbjM2MWhJYk4tNVlkNUVFaVhCcDRIcUVFVkwtcFpIMjkwSk5IT3lsS2Q3QTRIWEN0RkNoSVpFdHpESWtYYl9VLVZKNFMxcDNrTjQ0dGgzTTg?oc=5",
+      "followup_url": "",
+      "last_checked": "2027-01-02",
+      "source_type": "news_rss_candidate"
+    },
+    {
       "id": "ft1hxsernodu2qkrxuzkwmnl3enjxv1y1xzhsrdfsa0hndtg0rkixcg9wumzqdej4snfqynd0ogq5ae1ynji2-oc-5",
       "organization": "記事本文で確認してください",
       "title": "Schumer calls for AI guardrails after Google data breach - The Hill",
@@ -482,6 +497,21 @@
       "source_type": "news_rss_candidate"
     },
     {
+      "id": "leyenp0cvzzrk5awfrnn1d3bev5ou1omldfowxkc0davtr2rkvkv1zxcgznym5fvlnlrm0xn3nmmffby3rwdw-oc-5",
+      "organization": "記事本文で確認してください",
+      "title": "Town of Clarence warns employees of potential data breach following ransomware attack - WKBW",
+      "summary": "Town of Clarence warns employees of potential data breach following ransomware attack    WKBW",
+      "country": "海外",
+      "status": "investigating",
+      "published": "2026-12-30",
+      "records": "未確認",
+      "data_types": "未確認（公式発表を確認中）",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQm1NZDdSV1FEUTlCTEE3NUdzc0xKR1k2dnZ1RXlMY0J6Wm9mTE9wZXl0blUyODVKWUprXzdJV0ZjQS1XS1JTbTZDLUI5OEhVR04zNFNhN1ZLejRfdnRNcVcyUUpMMzkwOHFNVU5COWsxZlFNTDRKenJHY1VmWVdwVF9zdkZVU1RLYmdLSkhNMlEyenp0cVZzRk5aWFRNN1d3bEV5OU1oMldFOWxKc0daVTR2RkVKV1ZxcGZnYm5FVlNlRm0xN3NMMFFBY3Rwdw?oc=5",
+      "followup_url": "",
+      "last_checked": "2027-01-02",
+      "source_type": "news_rss_candidate"
+    },
+    {
       "id": "lkelg0rzdnswvselzxunfrem1bbdztsvvyc2zzrxnxei1isho3zepuwvzhlwyzbufdwevkym8tog41cndicue-oc-5",
       "organization": "記事本文で確認してください",
       "title": "無印良品が不正アクセス被害の会見 - 日経クロステック",
@@ -537,21 +567,6 @@
       "records": "未確認",
       "data_types": "未確認（公式発表を確認中）",
       "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fY1lJb2VtUXhDMnEyRU5nVkthb3FXanJoUzRjWDU2SnFDLTdjZmRUUldqXy1ROTVvZkVWRWEzUGVmRWlTbGhhdHFQMjhBVDVwTDNUTUVfTHVyZ0lXUEhWWF8xVDh6NFVPaVl4eg?oc=5",
-      "followup_url": "",
-      "last_checked": "2026-12-31",
-      "source_type": "news_rss_candidate"
-    },
-    {
-      "id": "leyenp0cvzzrk5awfrnn1d3bev5ou1omldfowxkc0davtr2rkvkv1zxcgznym5fvlnlrm0xn3nmmffby3rwdw-oc-5",
-      "organization": "記事本文で確認してください",
-      "title": "Town of Clarence warns employees of potential data breach following ransomware attack - WKBW",
-      "summary": "Town of Clarence warns employees of potential data breach following ransomware attack    WKBW",
-      "country": "海外",
-      "status": "investigating",
-      "published": "2026-12-30",
-      "records": "未確認",
-      "data_types": "未確認（公式発表を確認中）",
-      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQm1NZDdSV1FEUTlCTEE3NUdzc0xKR1k2dnZ1RXlMY0J6Wm9mTE9wZXl0blUyODVKWUprXzdJV0ZjQS1XS1JTbTZDLUI5OEhVR04zNFNhN1ZLejRfdnRNcVcyUUpMMzkwOHFNVU5COWsxZlFNTDRKenJHY1VmWVdwVF9zdkZVU1RLYmdLSkhNMlEyenp0cVZzRk5aWFRNN1d3bEV5OU1oMldFOWxKc0daVTR2RkVKV1ZxcGZnYm5FVlNlRm0xN3NMMFFBY3Rwdw?oc=5",
       "followup_url": "",
       "last_checked": "2026-12-31",
       "source_type": "news_rss_candidate"
@@ -1787,6 +1802,21 @@
       "source_type": "news_rss_candidate"
     },
     {
+      "id": "srdbxmzgwugxdetn4udf5nujjq0uwsnpyz2m1wdz3ve5kr2u2bgrqwdjhalvwcunyoxfqtfjnel9xbexuawq5-oc-5",
+      "organization": "記事本文で確認してください",
+      "title": "マイナポータル経由の申請システムに不正アクセス、約30万人の情報漏洩恐れ - 日経クロステック",
+      "summary": "マイナポータル経由の申請システムに不正アクセス、約30万人の情報漏洩恐れ    日経クロステック",
+      "country": "日本・国際",
+      "status": "investigating",
+      "published": "2026-12-25",
+      "records": "未確認",
+      "data_types": "未確認（公式発表を確認中）",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CdGxLV0pCMUFUTVpFd0hsZDhRSWpSRDBXMzgwUGxDeTN4UDF5NUJjQ0UwSnpyZ2M1WDZ3VE5KR2U2bGRQWDJhalVWcUNyOXFqTFJnel9XbExuaWQ5?oc=5",
+      "followup_url": "",
+      "last_checked": "2027-01-02",
+      "source_type": "news_rss_candidate"
+    },
+    {
       "id": "92nne4oepxnxlpul9jmef5rnrrvev4ouewzdvzq2m3oei4atdzrghjng56cxzfrlbhrdzvuzbtlwy1mmjobnc-oc-5",
       "organization": "記事本文で確認してください",
       "title": "日本専門医機構、サイバー攻撃により個人情報漏洩 - 日経メディカル",
@@ -2067,21 +2097,6 @@
       "records": "未確認",
       "data_types": "未確認（公式発表を確認中）",
       "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbzh2WUhWZE1zTmE1STRCNVFzZUpmTzFPNFl5ZDFEZW9KMDdVeHlGTXJ2WXJQWE5hOXlQTzVZaFhHaTZ5b0ZCNVIzcmU5dm83VTd2WFlWVEVpWFBpSGRFaEtiTUI4NDhtdTlPR0RyU0tPQWxUcGJzX1BKZVVTczUtQU5RcUkxdXJUbGI4bWtyaG1LUWs?oc=5",
-      "followup_url": "",
-      "last_checked": "2026-12-27",
-      "source_type": "news_rss_candidate"
-    },
-    {
-      "id": "srdbxmzgwugxdetn4udf5nujjq0uwsnpyz2m1wdz3ve5kr2u2bgrqwdjhalvwcunyoxfqtfjnel9xbexuawq5-oc-5",
-      "organization": "記事本文で確認してください",
-      "title": "マイナポータル経由の申請システムに不正アクセス、約30万人の情報漏洩恐れ - 日経クロステック",
-      "summary": "マイナポータル経由の申請システムに不正アクセス、約30万人の情報漏洩恐れ    日経クロステック",
-      "country": "日本・国際",
-      "status": "investigating",
-      "published": "2026-12-25",
-      "records": "未確認",
-      "data_types": "未確認（公式発表を確認中）",
-      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CdGxLV0pCMUFUTVpFd0hsZDhRSWpSRDBXMzgwUGxDeTN4UDF5NUJjQ0UwSnpyZ2M1WDZ3VE5KR2U2bGRQWDJhalVWcUNyOXFqTFJnel9XbExuaWQ5?oc=5",
       "followup_url": "",
       "last_checked": "2026-12-27",
       "source_type": "news_rss_candidate"
@@ -3734,21 +3749,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUNBUHFwR09NdVhBRlhWUjRyZDJscFpwY01lbXgtd24tNURWOW43WDhuLXQ3OXprM3BWNWtBRlc4LVkwb2RtOE5jT0JkVUdkakNadGdCXzlXMTZWX3dEMTJWYkduNHNyNmxRbElpcXJyWnVDMWlBTlNRcWczVk84dHhvZ0dXVG5PX3FVMFlLY3hRVGxCSmNn0gGrAUFVX3lxTFBSelZkdkgtYm5XRGZ3alc4TUJFbUptMDNSRkQzSndFbGgtVkU2b0NsT3dKc0VUdk45dURlVzJENE8yWkJTSkJWQ3BQMDU0Z2o3UDNUejdfZmhCQnQzbTJKdHQxdnF6UUVvT29ndmt4Rks5T2thTVdSRWpqMkVGTjZGMFBGdlkzMVdyVHYwalJyLW5Sc1FmclRuSllaRWpFSm5NSG9ZNWIzOVBzOA?oc=5",
       "followup_url": "",
       "last_checked": "2026-12-29",
-      "source_type": "news_rss_candidate"
-    },
-    {
-      "id": "jorurjb1bbylrldhbldvfstjc5mjyzcu5abdlgulb0amrjtlpwwjrpr0xpy2ditu13bfbdneqwee1vdjr1s0w-oc-5",
-      "organization": "記事本文で確認してください",
-      "title": "North Carolina to receive $2 million in AT&T data breach settlement - FOX Carolina News",
-      "summary": "North Carolina to receive $2 million in AT&T data breach settlement    FOX Carolina News",
-      "country": "海外",
-      "status": "investigating",
-      "published": "2026-12-22",
-      "records": "未確認",
-      "data_types": "未確認（公式発表を確認中）",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN21kWjlrbHFsaGRKTmhPZy1McFR1OWw4bVVZMkF0bnFhX0k0dmlBbmN0cXh4RkNJMTFoU1FUU0tHWHZCal9TNnozSkRlMktmZ2l2b2ZIbDFvTDRkWW82LTFjWjYwRGx5NXJoRURJb1BBYlRLdHBldVFSTjc5MjYzcU5abDlGUlB0amRJTlpwWjRPR0xPY2diTU13bFBDNEQweE1vdjR1S0w?oc=5",
-      "followup_url": "",
-      "last_checked": "2026-12-28",
       "source_type": "news_rss_candidate"
     }
   ]
